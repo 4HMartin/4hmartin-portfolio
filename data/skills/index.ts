@@ -6,10 +6,10 @@ export const SkillsData: {
     tools: string[];
 } = {
     frontend: [
-        "React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Redux", "Zustand", "Motion"
+        "React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Redux", "TanStack Query", "Zustand", "Motion"
     ],
     backend: [
-        "Node.js", "Express.js", "REST APIs", "JWT", "PHP", "Laravel", "SQL", "PostgreSQL", "Prisma ORM"
+        "Node.js", "Express.js", "REST APIs", "JWT", "PHP", "Laravel", "SQL", "PostgreSQL", "Prisma ORM", "Mongo DB", "Mongoose"
     ],
     learning: [
         "React Native", "Expo", "GraphQL", "Claude Code", "AWS"

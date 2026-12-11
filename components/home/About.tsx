@@ -56,7 +56,7 @@ export default function About() {
                         viewport={{ once: true, amount: "some" }}
                         custom={0.2}
                     >
-                        <DownloadCVButton />
+                        {/*<DownloadCVButton />*/}
                     </motion.div>
                 </article>
 

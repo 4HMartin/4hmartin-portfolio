@@ -104,7 +104,13 @@
     "usememo_info": "useMemo is a React hook that memoizes the result of an expensive computation, recalculating it only when its dependencies change, helping avoid unnecessary re-computations on every render.",
     "customhook_info": "A custom hook is a reusable JavaScript function whose name starts with 'use' that encapsulates stateful logic built from React's built-in hooks, allowing developers to share behavior across components without duplicating code.",
     "openrouterai_info": "Openrouter is a unified API gateway that provides access to multiple Large Language Model providers (OpenAI, Anthropic, Mistral, etc.) through a single interface and API key, simplifying model switching and cost optimization.",
-    "reactrouterdom_info": "React Router DOM is a library that enables client-side routing in React applications, allowing developers to build single-page applications with multiple views that update without full page reloads using declarative route definitions and navigation components."
+    "reactrouterdom_info": "React Router DOM is a library that enables client-side routing in React applications, allowing developers to build single-page applications with multiple views that update without full page reloads using declarative route definitions and navigation components.",
+    "mongodb_info": "MongoDB is a document-oriented NoSQL database that stores data as flexible, JSON-like (BSON) documents instead of rigid tables, offering horizontal scaling, rich querying, and an aggregation framework suited for evolving schemas.",
+    "mongoose_info": "Mongoose is an Object Document Mapper (ODM) for Node.js and MongoDB that provides schema-based modeling, type casting, validation, middleware hooks, and query building on top of the native MongoDB driver.",
+    "expressvalidator_info": "express-validator is a set of Express.js middleware wrappers around validator.js that validate and sanitize incoming request data—such as body fields, query parameters, headers, and cookies—and collect validation errors on the request object.",
+    "tanstackquery_info": "Server-state management library (useQuery and useMutation) handling request caching, query-key invalidation, and optimistic UI updates (setQueryData) in sync with the REST API.",
+    "dndkit_info": "A lightweight, modular, and accessible drag-and-drop toolkit for React. Built on custom hooks and pointer/keyboard sensors rather than the native HTML5 Drag and Drop API, offering zero-dependency core architecture, customizable collision detection, and fine-grained animation control.",
+    "axios_info": "Promise-based HTTP client for browser and Node.js. Supports request/response interceptors, automatic JSON parsing, request cancellation (AbortController), and custom instance defaults."
   },
   "contact_section": {
     "contact_label": "contact",
